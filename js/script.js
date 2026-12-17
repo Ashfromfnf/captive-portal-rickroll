@@ -10,7 +10,6 @@ function pickFile() {
     path = directory + files[i];
     document.getElementById("img").src = path + extension;
     document.getElementById("audio").src = path + extensionAudio;
-    document.getElementById("audioCtrl").volume = 100
 }
 
 pickFile()
